@@ -4,7 +4,6 @@
         "MimeTypes": [
             "application/x-dvi",
             "application/postscript",
-            "application/pdf",
             "image/x-eps"
         ],
         "Name": "PostScript, PDF and DVI Files",
@@ -82,5 +81,5 @@
         "Name[zh_HK]": "PostScript 、PDF 及 DVI 檔案",
         "Name[zh_TW]": "PostScript，PDF 與 DVI 檔 "
     },
-    "MimeType": "application/x-dvi;application/postscript;application/pdf;image/x-eps;"
+    "MimeType": "application/x-dvi;application/postscript;image/x-eps;"
 }

@@ -1,0 +1,11 @@
+{
+    "CacheThumbnail": true,
+    "KPlugin": {
+        "MimeTypes": [
+            "application/pdf"
+        ],
+        "Name": "Portable Document Format files",
+        "Name[zh_CN]": "PDF 可移植文档格式文件"
+    },
+    "MimeType": "application/pdf;"
+}

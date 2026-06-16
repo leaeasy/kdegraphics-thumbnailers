@@ -60,7 +60,13 @@ set_package_properties("QMobipocket6"    PROPERTIES
 
 ecm_set_disabled_deprecation_versions(QT 5.15.2 KF 5.100.0)
 
+find_package(Poppler "22.02.0" COMPONENTS Qt6)
+
 ecm_optional_add_subdirectory(ps)
+
+if(Poppler_FOUND)
+    ecm_optional_add_subdirectory(pdf)
+endif()
 
 if(KExiv2Qt6_FOUND AND KDcrawQt6_FOUND)
 ecm_optional_add_subdirectory(raw)
